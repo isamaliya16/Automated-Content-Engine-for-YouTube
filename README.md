@@ -232,8 +232,10 @@ Use videos you own or have permission to reuse. Live and upcoming videos are not
 
 <div align="center">
 
-**Ayush Isamaliya**
-*Python · Streamlit · Generative AI*
+### **Ayush Isamaliya**
+*Generative AI · Prompt Engineering · Python · Streamlit*
 
-<sub>Automated Content Engine for YouTube</sub>
+[![GitHub](https://img.shields.io/badge/GitHuB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/isamaliya16/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayush-isamaliya-686533312/)
+
 </div>
