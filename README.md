@@ -232,7 +232,7 @@ Use videos you own or have permission to reuse. Live and upcoming videos are not
 
 <div align="center">
 
-**Your Name**
+**Ayush Isamaliya**
 *Python · Streamlit · Generative AI*
 
 <sub>Automated Content Engine for YouTube</sub>
