@@ -1,0 +1,9 @@
+streamlit>=1.69
+openai>=1.60
+pydantic>=2
+python-dotenv
+SQLAlchemy>=2
+requests
+yt-dlp
+imageio-ffmpeg
+pytest
