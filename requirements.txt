@@ -7,3 +7,5 @@ requests
 yt-dlp
 imageio-ffmpeg
 pytest
+chromadb
+Authlib>=1.3.2
